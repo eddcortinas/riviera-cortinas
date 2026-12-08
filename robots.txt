@@ -1,0 +1,3 @@
+User-agent: *
+# Gerador interno: fora do Google
+Disallow: /
